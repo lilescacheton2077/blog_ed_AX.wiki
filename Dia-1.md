@@ -1,0 +1,3 @@
+
+preguntas (flask) : que estructura tiene?? para que funciona?? porque hay tantos ficheros y analizar sus ficheros  ( opinión )???
+En flask de puede desatacar que esta organizado por carpetas donde a cada carpeta contiene una función como por ejemplo el ".GitHub" aparecía algo de bug así que será una plantilla general para cuando algo del código salga mal se destaque el tipo de error y donde se encuentra cuyo error. así que cada carpeta y pagina dentro de "flask" tienen diversas funciones como resúmenes, guías, licencias de uso y el código que funciona , que en este caso podría ser "pyproject.toml".
