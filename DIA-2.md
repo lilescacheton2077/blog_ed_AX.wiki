@@ -1,0 +1,1 @@
+hoy hemos estado aprendiendo a añadir erramientas al visual estudios poniendo el python y el git dentro del visual para asi facilitar mas la programacion y mantener el orden que se denota dentro de las otras programaciones dentro del git hub
