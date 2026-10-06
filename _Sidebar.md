@@ -1,2 +1,1 @@
-<img width="1637" height="947" alt="{3EEE39BA-683D-493B-A0E2-68AAB2356C48}" src="https://github.com/user-attachments/assets/364a4a80-e518-4fb8-acfc-cd54c0668d6f" />
-he podido modificar el readme !!!!!! VAMOSSSSSSSSSSSSSS SIN PERDERME EN CLASES COMO LA OTRA VEZ 
+me equivoque xd
