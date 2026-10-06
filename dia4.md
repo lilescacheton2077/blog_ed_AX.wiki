@@ -1,0 +1,2 @@
+<img width="1637" height="947" alt="{3EEE39BA-683D-493B-A0E2-68AAB2356C48}" src="https://github.com/user-attachments/assets/67c0f705-9d1e-4ab3-9d1a-dbf0164c8401" />
+he podido cambiar e readme  sin perderme como la otra clase teniando que hacer toda la clase ne casa 
