@@ -1,2 +1,2 @@
-<img width="1637" height="947" alt="{3EEE39BA-683D-493B-A0E2-68AAB2356C48}" src="https://github.com/user-attachments/assets/67c0f705-9d1e-4ab3-9d1a-dbf0164c8401" />
+<img width="346" height="129" alt="{DE4DB1F6-3486-4DE5-8526-0C5006F83216}" src="https://github.com/user-attachments/assets/11697be8-da95-44f4-aec1-d051ce499d1a" />
 he podido cambiar e readme  sin perderme como la otra clase teniando que hacer toda la clase ne casa 
