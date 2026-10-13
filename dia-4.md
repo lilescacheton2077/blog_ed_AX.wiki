@@ -1,0 +1,1 @@
+que son los requisitos funcionales ? son las funciones que estan dentro del programa donde funciona dnetro de si es decir, a la hora de logear eso mismo ya es un requeriment funcional. Donde el flask tiene escribir logear registrarlo y poner comentarios y mas. En mas detalle el flask 
