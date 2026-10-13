@@ -11,3 +11,4 @@ lista de cosas que se podria añadir:
 -estadisticas
 
 -likes y guaradar  los posts
+<img width="947" height="512" alt="{C020BFF3-EB4F-45AB-B5E3-604918D92611}" src="https://github.com/user-attachments/assets/da1b96a1-a5c4-40b8-b94a-3ad05986b18d" />
