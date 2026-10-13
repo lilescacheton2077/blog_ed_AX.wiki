@@ -1,1 +1,2 @@
 hoy hemos estado aprendiendo a añadir erramientas al visual estudios poniendo el python y el git dentro del visual para asi facilitar mas la programacion y mantener el orden que se denota dentro de las otras programaciones dentro del git hub
+<img width="944" height="480" alt="{21F3289C-DB72-48B3-ABBF-06B0607D380A}" src="https://github.com/user-attachments/assets/aa2c0fec-06fc-4459-91bf-bb8a72a32806" />
