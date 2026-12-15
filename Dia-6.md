@@ -3,7 +3,12 @@ Y esto esta relacionado en las tablas de trabajo ya que la arquitectura en base 
 atributos de una buena arquitectura:
 actores/roll= cliente , administrador , trabajador.
 accion: lo que ha de hacer el programa para el actor.
+Diagrama de secuencia (los diagramas de secuencia es una manera visual de las consecuencia de si haces x cosa): el usuario de la a comprar al producto --> el sistema la pregunta por pago, ubicacion, nombre y confirmacion de pago --> llega al sistema de envio --> el envio entra en proceso --> llega al usuario
+
+***
+
+
 
 Actores(en flask): registrado,  no registrado,        autentificador       ,     tablon
 Acciones(en flask):  postear ,      leer     ,comprobar si esta registrado , reunir todos los posts
-
+Diagrama de secuencia(en flask):el usuario se registra --> el sistema lo registra -->al registrar observa la base de datos --> si hay un usuario igual no lo acepta y  si sí puede registrarse --> puede hacer post --> hace post -->al hacer post entra a la sql -->devulve todos los post --> muestra el tablon con todos los post
